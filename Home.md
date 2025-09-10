@@ -16,3 +16,8 @@ Het lijkt me interessant om deze site te bouwen.
 En om samen te werken.
 
 Ik heb wel nog een vraag over hoe ik aan de informatie ga komen om deze site zelfstandig te bouwen.
+
+ 10september
+Vandaag heb ik geleerd om media querys te gebruiken.
+Dat apparaten verschillende hoeveelheden pixels hebben. 
+Hoe ik door middel van de besproken onderdelen vandaag (mediaquerys en pixels) toepassingen kon maken aan mijn squad page.
