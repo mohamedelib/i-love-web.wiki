@@ -52,3 +52,4 @@ A strong visual hierarchy is achieved when there is a clear viewing order to the
 Met de quote bedoelt hij dat door een sterke visuele hierarchie pas van pas is gekomen als er een duidelijke kijk volgorde is op elementen op het scherm. Veel mensen valt visuele hierarchie niet op, maar het is 1 van de makkelijkste manieren om een design sterker of zwakker te maken.
 Joshua porter is de founder van bokardo design. Een design consultant die zich richt op social media web applicatie. Hij doet interface design, evolutie en consulten voor een grote groep mensen.
 Je heb verschillende variaties in figma gemaakt voor de layout en de visuele hierarchie en dit aa neen github toegevoegd portflow.
+http://bokardo.com/principles-of-user-interface-design/
