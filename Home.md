@@ -33,3 +33,22 @@ volgens de html checker zijn er stray hr tag op 36 want hij zit niet in de body
 je hebt geen title in de head zitten volgens de html checker.
 
 Ik heb nog geen bronnen toegevoegd maar ik ga de random kanaal in teams checken.
+
+
+----- 15september
+Op welke manieren kan je visuele hierarchie aanbrengen in je ontwerp, leg ze kort uit en voeg een bron toe:
+Goed gebruik maken van kleur en contrast in de header van de page. 
+witruimte en positie op het scherm verbeteren.
+https://24ways.org/2014/%0Bintegrating-contrast-checks-in-your-web-workflow
+
+Welke niveaus van visuele hierarchie heb je geleerd.
+Grootte: 
+kleur contrast
+witruime en positie op het scherm
+animatie
+Wie is joshua proter eigenlijk en wat bedoelt hij met zijn quote over visuel hierarchy( voeg de bron over princeples of user interface design toe)
+A strong visual hierarchy is achieved when there is a clear viewing order to the visual elements on a screen. Most people don't notice visual hierarchy but it is one of the easiest ways to strengthen (or weaken) a design
+
+Met de quote bedoelt hij dat door een sterke visuele hierarchie pas van pas is gekomen als er een duidelijke kijk volgorde is op elementen op het scherm. Veel mensen valt visuele hierarchie niet op, maar het is 1 van de makkelijkste manieren om een design sterker of zwakker te maken.
+Joshua porter is de founder van bokardo design. Een design consultant die zich richt op social media web applicatie. Hij doet interface design, evolutie en consulten voor een grote groep mensen.
+Je heb verschillende variaties in figma gemaakt voor de layout en de visuele hierarchie en dit aa neen github toegevoegd portflow.
