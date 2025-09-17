@@ -53,3 +53,6 @@ Met de quote bedoelt hij dat door een sterke visuele hierarchie pas van pas is g
 Joshua porter is de founder van bokardo design. Een design consultant die zich richt op social media web applicatie. Hij doet interface design, evolutie en consulten voor een grote groep mensen.
 Je heb verschillende variaties in figma gemaakt voor de layout en de visuele hierarchie en dit aa neen github toegevoegd portflow.
 http://bokardo.com/principles-of-user-interface-design/
+
+September 17
+Vandaag heb ik met mijn team besproken welke punten we aan de squad page kunnen verbeteren. Ik heb geleerd om in een deelbestand georganiseerd te kunnen werken. Kritiek te krijgen en om die kritiek aan te passen zodat de site beter wordt.
