@@ -56,3 +56,13 @@ http://bokardo.com/principles-of-user-interface-design/
 
 September 17
 Vandaag heb ik met mijn team besproken welke punten we aan de squad page kunnen verbeteren. Ik heb geleerd om in een deelbestand georganiseerd te kunnen werken. Kritiek te krijgen en om die kritiek aan te passen zodat de site beter wordt.
+
+
+22september
+
+Een briefing analyseren,
+communiceren met opdrachtgevers,
+Gezamelijk met klasgenoten denken over innovaties.
+
+Wat ik wil leren deze sprint is het maken van een project met bepaalde regelgevingen.
+Een responsive design maken voor de opdrachtgever. 
