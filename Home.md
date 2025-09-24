@@ -70,4 +70,11 @@ Een responsive design maken voor de opdrachtgever.
 
 --------------
 Wo 24 september
-Wat ik vandaag heb geleerd over schetsen
+Wat voor tips ik vandaag heb gekregen voor schetsen zijn:
+vier rechte lijnen = een frame of flow of knop..
+schetsen heeft ook een communicatieve functie, anderen moeten je schets kunnen lezen.
+gebruik een schaduw voor klikbare elementen
+
+schrijf eerst de tekst dan de knop
+
+laat de hierarchie in de typografie zien. Belangrijke teksten en titels uitschrijven .
