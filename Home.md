@@ -66,3 +66,8 @@ Gezamelijk met klasgenoten denken over innovaties.
 
 Wat ik wil leren deze sprint is het maken van een project met bepaalde regelgevingen.
 Een responsive design maken voor de opdrachtgever. 
+
+
+--------------
+Wo 24 september
+Wat ik vandaag heb geleerd over schetsen
