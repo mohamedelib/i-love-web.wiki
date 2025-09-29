@@ -86,3 +86,12 @@ Ik heb geleerd om comments toe te voegen in een code,
 li element kan niet in een article en main element niet vergeten te gebruiken.
 Ik vond de feedback die ik heb ontvangen goed, maandag ga ik verder met de main te plaatsen, bekijken waar ik de article element gebruik en een ul maken voor de footer met de namen.
 De feedback die ik had gegeven had een ander zeker wat aan. Aangezien er dingen miste waar de persoon nog niet alles van wist. Ik kan als tip gebruiken om mij verder te verdiepen in de verschillende elementen.
+
+-----
+29september
+Flexbox werkt in 1 richting tegelijk rij of kolom en is handig met centreren uitlijnen en verdelen
+grid werkt in 2 richtingen meer geschikt voor complexe layouts met meerder secties in netjes in een raster moeten passen.
+
+default layout mode van elk element is block of inline
+
+Voor de opdracht van de opdrachtgever heb ik grid en flexbox nodig.
