@@ -95,3 +95,12 @@ grid werkt in 2 richtingen meer geschikt voor complexe layouts met meerder secti
 default layout mode van elk element is block of inline
 
 Voor de opdracht van de opdrachtgever heb ik grid en flexbox nodig.
+
+
+1oktober
+Dit zijn 3 eigenschappen van leesbare tekst.
+font-size: 16px;
+line-height: 1.4;
+max-width: 30rem;
+
+Je begint mobile first met een klein scherm. dit kun je in je code verwerken met mediaqueries min-width/max-width.
