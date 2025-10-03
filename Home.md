@@ -104,3 +104,15 @@ line-height: 1.4;
 max-width: 30rem;
 
 Je begint mobile first met een klein scherm. dit kun je in je code verwerken met mediaqueries min-width/max-width.
+
+
+---------------
+3 oktober
+
+Wat ik geleerd heb van andere mensen hun code is. Dat je moet beginnen met mobile-first bouwen.
+Mediaqueries voor verschillende maten.
+Het CSS bestand afzonderlijk te maken van het html bestand dus niet in <style> element.
+
+Ik had als feedback gekregen om de line-height op 1.4 te zetten. Dit ga ik meenemen naar maandag aangezien ik vergeten was de line-height toe te voegen. De styling zit niet in een css bestand. Dus dat moet ik ook nog veranderen.
+
+Ik heb zelf ook feedback gegeven. De personen in kwestie hadden er wat aan aangezien ze een cruciale taak zijn vergeten. (het hebben van mobile designs en werken in mobile first.)
