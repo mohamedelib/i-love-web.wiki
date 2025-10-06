@@ -116,3 +116,14 @@ Het CSS bestand afzonderlijk te maken van het html bestand dus niet in <style> e
 Ik had als feedback gekregen om de line-height op 1.4 te zetten. Dit ga ik meenemen naar maandag aangezien ik vergeten was de line-height toe te voegen. De styling zit niet in een css bestand. Dus dat moet ik ook nog veranderen.
 
 Ik heb zelf ook feedback gegeven. De personen in kwestie hadden er wat aan aangezien ze een cruciale taak zijn vergeten. (het hebben van mobile designs en werken in mobile first.)
+
+
+6okt
+Conventies die ik heb geleerd zijn:
+mediaquries nesten.
+Gebruik maken van witregels.
+Tabs en spaties gebruiken in je code.
+
+Het maken van comments en sections maken waardoor je de leesbaarheid van je html en css kunt verbeteren.
+
+Refactoren is het herstructureren van de broncode van een computerprogramma met als doel de leesbaarheid en onderhoudbaarheid te verbeteren of het stuk code te vereenvoudigen.
