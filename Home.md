@@ -127,3 +127,9 @@ Tabs en spaties gebruiken in je code.
 Het maken van comments en sections maken waardoor je de leesbaarheid van je html en css kunt verbeteren.
 
 Refactoren is het herstructureren van de broncode van een computerprogramma met als doel de leesbaarheid en onderhoudbaarheid te verbeteren of het stuk code te vereenvoudigen.
+
+
+8 okt.
+De feedback van de mentor was goed. Aangezien ik niet gedacht had aan het veranderen van de standaard font. Dat ga ik dus veranderen en de logo grootte van de header ga ik ook veranderen voor de review.
+
+De belangrijkste vraag voor de opdrachtgever is, of hij tevreden is met mijn design en wat er veranderd aan kan worden.
