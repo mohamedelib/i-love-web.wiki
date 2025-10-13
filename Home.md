@@ -133,3 +133,21 @@ Refactoren is het herstructureren van de broncode van een computerprogramma met 
 De feedback van de mentor was goed. Aangezien ik niet gedacht had aan het veranderen van de standaard font. Dat ga ik dus veranderen en de logo grootte van de header ga ik ook veranderen voor de review.
 
 De belangrijkste vraag voor de opdrachtgever is, of hij tevreden is met mijn design en wat er veranderd aan kan worden.
+
+ma 13 okt
+Toegankelijkheid en WCAG
+Toegankelijkheid is belangrijk voor iedereen die een website of app gebruikt, vooral voor mensen met een beperking (zoals slechtzienden, slechthorenden etc. 
+
+Ik moet voor woensdag nog de handmatige checks uitvoeren en uitschrijven van de gekozen website.
+
+3 moeilijke richtlijnen:
+Contrast tussen tekst en achtergrond:
+De tekst moet voldoende opvallen zodat ook mensen met slecht zicht het kunnen lezen. 
+
+Alternatieve tekst (alt-tekst) voor afbeeldingen:
+Je moet voor elke afbeelding een beschrijvende tekst toevoegen. Dat is moeilijk wanneer afbeeldingen veel informatie bevatten of decoratief zijn.
+
+Toetsenbord-navigatie:
+Alles op de website moet bedienbaar zijn zonder muis.
+
+De 1e taak die ik ga oppakken is kleur en contrast voor de leertaak
