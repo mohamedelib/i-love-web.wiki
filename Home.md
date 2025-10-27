@@ -151,3 +151,9 @@ Toetsenbord-navigatie:
 Alles op de website moet bedienbaar zijn zonder muis.
 
 De 1e taak die ik ga oppakken is kleur en contrast voor de leertaak
+
+ma 27 okt
+Een kleurcombinatie met een goed contrast is wit en zwart.
+
+Een kleurcontrast die minder goed werkt is bijvoorbeeld geel en rood.
+Ik denk dat ik mij ga houden aan A of AA aangezien dit wat simpeler is.
