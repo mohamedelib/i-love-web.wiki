@@ -157,3 +157,14 @@ Een kleurcombinatie met een goed contrast is wit en zwart.
 
 Een kleurcontrast die minder goed werkt is bijvoorbeeld geel en rood.
 Ik denk dat ik mij ga houden aan A of AA aangezien dit wat simpeler is.
+
+
+29 oktober 
+Hetgeen wat ik anders aan ga pakken tijdens de sprint review. Is het meer stellen van kritische vragen.
+
+Ik heb nu als verbetering in mijn readme een wcag audit op mijn eigen site. En meerdere paginas.
+
+Ik wil feedback op de 3 volgende dingen tijdens de sprint:
+Mijn Huisstijl
+Mijn logo
+mijn 2e pagina.
