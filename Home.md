@@ -168,3 +168,13 @@ Ik wil feedback op de 3 volgende dingen tijdens de sprint:
 Mijn Huisstijl
 Mijn logo
 mijn 2e pagina.
+
+10nov 
+Wat ik vandaag geleerd heb is het maken van een style guide, een stylesheet en hoe andere bedrijven dit doen.
+bronnen  die interressant zijn:
+https://www.webfx.com/blog/web-design/css-style-guides/#:~:text=CSS%20style%20guides%20are%20a,maintain%20consistency%20across%20a%20product.
+https://zeroheight.com/726f8c765/p/227af1-decathlon-design-system
+Grappige memes van de dag;
+<img width="600" height="450" alt="image" src="https://github.com/user-attachments/assets/6f2989c7-d2d1-4823-b4ca-96e2c8fe188e" />
+
+<img width="682" height="853" alt="image" src="https://github.com/user-attachments/assets/4f4ef217-dc6a-49b5-b46d-d70a067fc732" />
