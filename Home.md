@@ -178,3 +178,24 @@ Grappige memes van de dag;
 <img width="600" height="450" alt="image" src="https://github.com/user-attachments/assets/6f2989c7-d2d1-4823-b4ca-96e2c8fe188e" />
 
 <img width="682" height="853" alt="image" src="https://github.com/user-attachments/assets/4f4ef217-dc6a-49b5-b46d-d70a067fc732" />
+
+12november
+Drie dingen die ik vandaag heb geleerd zijn het maken van een stylesheet, het gebruiken van customproperties en het specificeren van een element.
+
+Interessante bronnen over dit onderwerp:
+https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties
+https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Basic_selectors
+
+Ik wil mij de komende tijd in custom properties gaan verdiepen.
+
+14nov
+Ik heb feedback gegeven aan de team van Jamievos en toasterbath0758 over hun styleguide. Waarover ik feedback heb gegeven is het volgende:
+De kleuren hadden geen duidelijke beschrijving en alleen kleurcodes. Dus het is niet duidelijk voor wat het gebruikt wordt.
+De heading 5 en 6 missen nog.
+De buttons hadden geen duidelijke classes
+De links onderin de styleguide hebben geen hover.
+Blockquotes en buttons hebben geen duidelijke naamgeving.
+
+De issues die ik assigned heb gekregen ga ik dit weekend verwerken.
+
+
