@@ -197,5 +197,7 @@ De links onderin de styleguide hebben geen hover.
 Blockquotes en buttons hebben geen duidelijke naamgeving.
 
 De issues die ik assigned heb gekregen ga ik dit weekend verwerken.
+-----
+19 nov
 
 
