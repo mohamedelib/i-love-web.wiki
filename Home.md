@@ -198,6 +198,22 @@ Blockquotes en buttons hebben geen duidelijke naamgeving.
 
 De issues die ik assigned heb gekregen ga ik dit weekend verwerken.
 -----
-19 nov
+21 nov
 
+Antwoorden Vragen voor de learning journal.
+Maak je genoeg gebruik van de gezamelijke stylesheet.
+Ja, alleen op fonts na aangezien ik de font niet mooi vind. En we nog na gaan denken op een alternatief.
+Benoem twee voorbeelden hoe je gebruik maakt van de cascade.
+* Ik gebruik de specifity voor de fonts zodat ik niet de font van de stylesheet krijg maar de font die ik wil voor een bepaalde header.
+* Regels die later in de CSS staan voorrang.
+
+Schrijf 3 custom properties op die je gebruikt in je eigen repo vanuit de gezamelijke stylesheet.
+"--accentkleur-lightmode)"
+"--hover"
+"--secondary-color-lightmode"
+
+Heb je door de code/design review verbeterpunten gevonden voor de gezamelijke stylesheet? Welke issues zijn er op de gezamelijke repo ingeschoten. (op basis van jouw werk?
+Jazeker, we hadden nog geen algemene styling voor inputvelden.
+We hebben kortere en betere namen voor de customproperties
+en herhaling van code weggehaald.
 
