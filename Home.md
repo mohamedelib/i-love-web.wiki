@@ -217,3 +217,22 @@ Jazeker, we hadden nog geen algemene styling voor inputvelden.
 We hebben kortere en betere namen voor de customproperties
 en herhaling van code weggehaald.
 
+24nov
+
+Law of Common Region bronnen:
+https://lawsofux.com/law-of-common-region/
+https://www.nngroup.com/articles/common-region/
+Law of Proximity bronnen:
+https://lawsofux.com/law-of-proximity/
+https://www.nngroup.com/articles/gestalt-proximity/
+https://www.chrbutler.com/gestalt-principles-of-design-proximity/
+Law of Similarity bronnen:
+https://lawsofux.com/law-of-similarity/
+https://www.nngroup.com/articles/gestalt-similarity/
+https://www.chrbutler.com/gestalt-principles-of-design-similarity/
+
+Voorbeeld die ik heb gemaakt:
+<img width="902" height="547" alt="image" src="https://github.com/user-attachments/assets/fea1e2ab-267d-450b-982e-4f1b0bd1fd4a" />
+
+De 2 dingen die ik nog wil leren is het gebruiken van javascript
+en het leren van border-box margins.
