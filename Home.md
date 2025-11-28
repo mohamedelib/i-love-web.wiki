@@ -331,6 +331,10 @@ https://github.com/mohamedelib/look-and-feel-corporate-identity/issues/10
 13
 **Ik weet hoe ik in HTML formulieren en formulierelementen maak, hoe ik validatieregels in HTML attributen meegeef, hoe ik verschillende states kan stylen met CSS en wat het verschil is tussen een placeholder en een label.**
 
+Dit zit er ook in aangezien ik vaker formulieren heb gemaakt in mijn vrije tijd. Hier een link hoe ik dit toepas:
+
+https://github.com/mohamedelib/look-and-feel-corporate-identity/issues/15
+
 Formulieren zitten erin.  Validatieregels begrijp ik niet helemaal maar bijvoorbeeld required begrijp ik. States stylen lukt ook (hover/active). en begrijp ook het verschil tussen een placeholder en label. De label is de echte naam van de form element en de placeholder een tekst die hint in de formulier input zelf. 🤓 
 
 14
