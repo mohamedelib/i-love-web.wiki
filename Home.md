@@ -243,37 +243,54 @@ en het leren van border-box margins.
 **Ik weet hoe ik met GitHub iteratief kan werken, gebruik issues en sub-issues, en ik kan uitleggen wat een fork, clone, commit, push, pull, merge en conflict inhouden.** 
 
 Ik snap wat al deze dingen zijn, alleen niet wat een conflict is . 🤓 
+
+Hier is een voorbeeld waarbij ik iteratief werk: 
+https://dlo.mijnhva.nl/d2l/common/dialogs/quickLink/quickLink.d2l?ou=6606&type=lti&rcode=5A5AD6A8-DE14-49BB-9121-D347F48A3226-1581090&srcou=6606&launchFramed=1&framedName=Portflow
 2
 **Ik weet van HTML wat elementen, tags en attributen zijn, en hoe ik mijn HTML kan valideren, en van CSS wat selectors, properties, values, units en combinators zijn.** 🍗 Yes begrijp ik.
+
+Hier een voorbeeld waar ik mijn html valideer:
+https://github.com/mohamedelib/all-human-accessible-website/issues/14
 3
 **Ik weet hoe ik Figma kan gebruiken om te variëren, hoe ik interactieve prototypes kan maken, en ik kan inschatten op welk moment ik verder ga in code.** 
 
 Ik weet hoe ik figma kan gebruiken alleen loop soms vast als ik iets wil maken aangezien ik het programma niet helemaal ken. 🤓 
 
+Hier een link naar mijn figma schetsen en prototypes: https://github.com/mohamedelib/all-human-accessible-website/issues/8
+
 4
 **Ik weet alle Layout Modes in CSS en eigenschappen van elke te benoemen, kan van (onderdelen van) een ontwerp bepalen welke ik inzet, en ze toepassen en combineren.** 
 
-Ik ken niet alle layout modes. Alleen grid en flex. En met grid heb ik soms wel wat moeite. 😅 
+Ik heb gewerkt met elke layout in een css opdracht, maar ik master ze niet allemaal. 😅 
+Hier een link naar de issues van de cssopdracht. Waar je 9 verschillende layouts kunt zien met een code gelinkt naar de issue. 
+https://github.com/mohamedelib/layout-in-css/issues
 5
 
 **Ik weet wat de WCAG richtlijnen zijn, hoe ik een WCAG audit met automatische en handmatige tests doe, en hoe ik testresultaten kan verwerken.**
 
 Dit begrijp ik. Ik heb ook meerdere keren een wcagaudit test gedaan.
+Hier een link van een wcag audit test: https://github.com/mohamedelib/all-human-accessible-website/wiki/WCAG-Audit
 🍗 
 
 6
 **Ik weet hoe ik met alleen HTML een prototype van (een deel van) een ontwerp maak, en waarom een robuust fundament(een sterke, solide en duurzame basis voor een constructie,) belangrijk is, voordat ik volgende lagen toevoeg. **
 
 Yes dit begrijp ik. 🍗 
-
+Hier een link naar de proto type naar HTML issue:
+https://github.com/mohamedelib/look-and-feel-corporate-identity/issues/3
 7
 **Ik weet hoe ik Mobile First ontwerp en ontwikkel, hoe ik dat kan herkennen in mijn CSS, hoe CSS nesting hierbij kan helpen, en wat het voordeel is van deze manier.**
 
 Dit begrijp ik. 🍗 
+Hier een issue waar ik laat zien dat ik mobile first werk:
+https://github.com/mohamedelib/look-and-feel-corporate-identity/issues/12
 8
 **Ik weet verschillende regels voor leesbaarheid van tekst, hoe ik de typografie kan aanpassen met CSS, en welke properties en units ik wanneer in kan zetten. ** 
 
-Begrijp ik alleen ik kan meer kennis op doen met typografie. 🤓 
+Begrijp ik alleen niet helemaal gemasterd 🤓 
+Hier een link over hoe ik dit toepas:
+https://github.com/mohamedelib/look-and-feel-corporate-identity/issues/13
+
 9
 
 **Ik weet hoe kleurcontrast te maken heeft met visuele hiërarchie én met toegankelijkheid, en hoe ik dit kan testen en verbeteren.**
