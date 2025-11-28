@@ -240,9 +240,9 @@ en het leren van border-box margins.
 28november
 20 antwoorden op 20 vragen.
 1
-Ik weet hoe ik met GitHub iteratief kan werken, gebruik issues en sub-issues, en ik kan uitleggen wat een fork, clone, commit, push, pull, merge en conflict inhouden. Ik snap wat al deze dingen zijn, alleen niet wat een conflict is . 🤓 
+**Ik weet hoe ik met GitHub iteratief kan werken, gebruik issues en sub-issues, en ik kan uitleggen wat een fork, clone, commit, push, pull, merge en conflict inhouden.** Ik snap wat al deze dingen zijn, alleen niet wat een conflict is . 🤓 
 2
-Ik weet van HTML wat elementen, tags en attributen zijn, en hoe ik mijn HTML kan valideren, en van CSS wat selectors, properties, values, units en combinators zijn. 🍗 
+**Ik weet van HTML wat elementen, tags en attributen zijn, en hoe ik mijn HTML kan valideren, en van CSS wat selectors, properties, values, units en combinators zijn.** 🍗 
 3
 Ik weet hoe ik Figma kan gebruiken om te variëren, hoe ik interactieve prototypes kan maken, en ik kan inschatten op welk moment ik verder ga in code. Ik weet hoe ik figma kan gebruiken alleen loop soms vast als ik iets wil maken aangezien ik het programma niet helemaal ken. 🤓 
 4
