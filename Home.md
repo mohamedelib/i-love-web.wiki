@@ -335,22 +335,38 @@ Dit zit er ook in aangezien ik vaker formulieren heb gemaakt in mijn vrije tijd.
 
 https://github.com/mohamedelib/look-and-feel-corporate-identity/issues/15
 
-Formulieren zitten erin.  Validatieregels begrijp ik niet helemaal maar bijvoorbeeld required begrijp ik. States stylen lukt ook (hover/active). en begrijp ook het verschil tussen een placeholder en label. De label is de echte naam van de form element en de placeholder een tekst die hint in de formulier input zelf. 🤓 
+Formulieren zitten erin.  States stylen lukt ook (hover/active) en begrijp ook het verschil tussen een placeholder en label. De label is de echte naam van de form element en de placeholder een tekst die hint in de formulier input zelf. 🤓 
 
 14
 **Ik weet wat Custom Properties in CSS zijn, waarom ze zo heten, hoe je ze gebruikt en dynamisch inzet, en hoe ze samenwerken met specificity, cascade en inheritance.** 
 
-Ik weet wat custom properties zijn. Waarom ze zo heten en hoe ik ze dynamisch inzet (Flexibel gebruikt of aanpast afhankelijk van de situatie). Specifity, inheritance en cascade zitten er ook in.
+
+Ik weet wat custom properties zijn. Waarom ze zo heten en hoe ik ze dynamisch inzet (Flexibel gebruikt of aanpast afhankelijk van de situatie). Specifity, inheritance en cascade zitten er ook in. 🍗 
+
+Hier een doorverwijzing naar code waar ik gebruik maak van bovenstaande punten:
+https://github.com/mohamedelib/look-and-feel-corporate-identity/blob/1dd39de2a8a9584bc03c101c40ee279a69c3f091/contact.css#L78
+https://github.com/mohamedelib/look-and-feel-corporate-identity/blob/1dd39de2a8a9584bc03c101c40ee279a69c3f091/contact.css#L152
+
+--primary-color-dark voor knoppen, outlines, footer
+--secondary-color-lightmode en --secondary-color-darkmode voor accentkleuren en hover-states
+Specifity:
+https://github.com/mohamedelib/look-and-feel-corporate-identity/blob/1dd39de2a8a9584bc03c101c40ee279a69c3f091/contact.css#L151C1-L158C2
+.links li a:hover is specifieker dan de algemene li, a regel
+
 
 15
 **Ik weet de basis van programmeren, zoals variabelen, functies, loops en data types, en ik weet wat het verschil is tussen een imperatieve taal en een declaratieve taal.**
 
  Snap hier nog niks van. Heb mij gefocust op html en css alleen. 🫣 
+
+
 16
+
 **Ik weet wat keyframe animaties in CSS zijn, hoe je ze kunt gebruiken, hoe ze verschillen van transitions, en wanneer je wat inzet.**
 
 Ik heb hier een css challenge voor gevolgd alleen ben vergeten hoe en wat. Aangezien ik het niet heb gebruikt in mijn projecten.
 17
+
 
 **Ik weet het verschil tussen feedback en feedforward in een User Interface, hoe die samenwerken, en hoe duidelijke labels de User Interface beter kunnen maken.** 🫣 
 
