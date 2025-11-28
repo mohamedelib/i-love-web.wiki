@@ -321,8 +321,12 @@ Ik heb hier een css challenge voor gevolgd alleen ben vergeten hoe en wat. Aange
 **Ik weet wat een gebruikerstest is, hoe je deze voorbereidt, en hoe je met een user story, testplan, scenario en observeren tot bruikbare testresultaten komt.** 🫣 
 
 19
-**Ik weet hoe ik in JavaScript via het Document Object Model met querySelector, addEventListener en classList micro-interacties toe kan voegen aan mijn website.** 🫣 
+**Ik weet hoe ik in JavaScript via het Document Object Model met querySelector, addEventListener en classList micro-interacties toe kan voegen aan mijn website.**
+
+ 🫣 
+
  20
 **Ik weet wat UI events en event properties zijn, hoe ik verschillende UI events in JavaScript kan gebruiken, en wat een callback functie is.**
+
  🫣 
  
