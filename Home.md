@@ -305,17 +305,28 @@ https://github.com/mohamedelib/all-human-accessible-website/issues/18
 10
 **Ik weet hoe ik een duidelijke Readme en Wiki kan opleveren, hoe ik Markdown(simpele tekst zoals  deze journey) hierin toe kan passen, hoe ik mijn werk aan een opdrachtgever presenteer tijdens een Sprint Review en hoe ik inhoudelijke feedback kan krijgen.** 
 
-🍗 Dit zit er ook in
+🍗 Dit zit er ook in. Hier bijvoorbeeld een link naar een readme:
+https://github.com/mohamedelib/all-human-accessible-website/blob/main/README.md
+
+Een gemaakte wiki: 
+https://github.com/mohamedelib/all-human-accessible-website/wiki/WCAG-Audit
+
+Feedback die ik gekregen heb tijdens een sprint review: 
+https://github.com/mohamedelib/look-and-feel-corporate-identity/issues/2
+
 
 11
 **Ik weet wat in CSS specificity, cascade en inheritance betekenen, en kan deze onderwerpen via een schets uitleggen aan iemand anders.**
 
-😅 Specifity begrijp ik . Cascade(hetgene wat onderaan staat heeft voorrang in de code) Inheritance niet helemaal (het toevoegen van bold / em in een p bijvoorbeeld)
+Dit zit er ook wel lekker in. 🤓 
+Hier een link waar je kunt zien dat ik de bovenstaande punten toepas:
+https://github.com/mohamedelib/look-and-feel-corporate-identity/issues/14
 
 12
 **Ik weet verschillende Gestalt wetten te benoemen en kan ze inzetten om ontwerpen beter (of slechter) te maken.**
 
-😓  Ik weet niet uit mijn hoofd wat ze betekenen. Als ik een uitleg lees erover weet ik wel hoe ik ze moet toepassen.
+Yes hier heb ik mee gewerkt en dit zit er ook wel lekker in. Hier een link naar de issue waar ik 3 gestalt wetten toepas:
+https://github.com/mohamedelib/look-and-feel-corporate-identity/issues/10
 
 13
 **Ik weet hoe ik in HTML formulieren en formulierelementen maak, hoe ik validatieregels in HTML attributen meegeef, hoe ik verschillende states kan stylen met CSS en wat het verschil is tussen een placeholder en een label.**
