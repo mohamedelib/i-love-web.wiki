@@ -295,7 +295,12 @@ https://github.com/mohamedelib/look-and-feel-corporate-identity/issues/13
 
 **Ik weet hoe kleurcontrast te maken heeft met visuele hiërarchie én met toegankelijkheid, en hoe ik dit kan testen en verbeteren.**
 
-Yes dit zit erin 🍗 
+Yes dit zit erin 🍗  Hier links naar kleurcontrast tests:
+https://github.com/mohamedelib/all-human-accessible-website/issues/22
+https://github.com/mohamedelib/all-human-accessible-website/issues/21
+https://github.com/mohamedelib/all-human-accessible-website/issues/20
+https://github.com/mohamedelib/all-human-accessible-website/issues/19
+https://github.com/mohamedelib/all-human-accessible-website/issues/18
 
 10
 **Ik weet hoe ik een duidelijke Readme en Wiki kan opleveren, hoe ik Markdown(simpele tekst zoals  deze journey) hierin toe kan passen, hoe ik mijn werk aan een opdrachtgever presenteer tijdens een Sprint Review en hoe ik inhoudelijke feedback kan krijgen.** 
