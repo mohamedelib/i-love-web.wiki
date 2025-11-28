@@ -238,7 +238,10 @@ De 2 dingen die ik nog wil leren is het gebruiken van javascript
 en het leren van border-box margins.
 
 28november
+
 20 antwoorden op 20 vragen.
+
+
 1
 **Ik weet hoe ik met GitHub iteratief kan werken, gebruik issues en sub-issues, en ik kan uitleggen wat een fork, clone, commit, push, pull, merge en conflict inhouden.** 
 
