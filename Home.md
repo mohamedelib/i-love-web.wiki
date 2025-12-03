@@ -386,3 +386,13 @@ Ik heb hier een css challenge voor gevolgd alleen ben vergeten hoe en wat. Aange
 
  🫣 
  
+
+28 November.
+
+3 leervragen op basis van de stof vandaag:
+Hoe ga ik mijn schets uitwerken in javascript?
+Hoe ga ik javascript leren?
+Hoeveel javascript ga ik gebruiken in mijn projecten?
+
+Ik ken elke javascript begrip nog niet. Alles is nog nieuw voor mij.
+Ik ga zeker oefenen met javascript.
