@@ -396,3 +396,10 @@ Hoeveel javascript ga ik gebruiken in mijn projecten?
 
 Ik ken elke javascript begrip nog niet. Alles is nog nieuw voor mij.
 Ik ga zeker oefenen met javascript.
+
+
+3December
+met het 3 stappenplan heb ik een interactie toegevoegd op mijn submit button. Ik doe geen JSfundamentals taken aangezien ik een eigen javascript course volg.
+
+8dec
+Ik heb de 1e 5 expirementen al gemaakt, ik wil de interaction button style toevoegen aan mijn buttons in mn site.
