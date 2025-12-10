@@ -403,3 +403,14 @@ met het 3 stappenplan heb ik een interactie toegevoegd op mijn submit button. Ik
 
 8dec
 Ik heb de 1e 5 expirementen al gemaakt, ik wil de interaction button style toevoegen aan mijn buttons in mn site.
+
+10dec
+Wat ik nog niet wist was dat je de browserpopup text kon veranderen. Bijvoorbeeld de tekst die wordt weergegeven als ik de required velden niet heb ingevuld.
+Bron:
+https://developer.mozilla.org/en-US/docs/Web/API/HTMLInputElement/setCustomValidity
+
+De interactie die ik voor vrijdag wil gaan testen is de [zoekfunctie](https://github.com/mohamedelib/fix-the-flow-interactive-website/issues/12)
+
+Mijn favoriete browser is chrome, aangezien ik hier sinds kleins al mee werk.
+
+Ik denk dat het goed is voor eindgebruikers dat er meerdere browsers bestaan aangezien, er meer concurrentie is. Het stimuleert snelheid en innovatie.
