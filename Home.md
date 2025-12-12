@@ -414,3 +414,8 @@ De interactie die ik voor vrijdag wil gaan testen is de [zoekfunctie](https://gi
 Mijn favoriete browser is chrome, aangezien ik hier sinds kleins al mee werk.
 
 Ik denk dat het goed is voor eindgebruikers dat er meerdere browsers bestaan aangezien, er meer concurrentie is. Het stimuleert snelheid en innovatie.
+
+12dec
+Het testen met een testpersoon ging goed, ze praatte hardop waardoor ik mee kon gaan met hun gedachtegang. Ik heb wel een keer een vraag tussendoor beantwoord aangezien ze in het begin de scenario niet helemaal begrepen. 
+
+Wat goed ging tijdens de user test was dat uiteindelijk nadat ik het scenario had veranderd. De gebruiker gelijk de interactie kon vinden. Wat ik de volgende keer beter kan doen is het specificeren van een scenario.
