@@ -419,3 +419,9 @@ Ik denk dat het goed is voor eindgebruikers dat er meerdere browsers bestaan aan
 Het testen met een testpersoon ging goed, ze praatte hardop waardoor ik mee kon gaan met hun gedachtegang. Ik heb wel een keer een vraag tussendoor beantwoord aangezien ze in het begin de scenario niet helemaal begrepen. 
 
 Wat goed ging tijdens de user test was dat uiteindelijk nadat ik het scenario had veranderd. De gebruiker gelijk de interactie kon vinden. Wat ik de volgende keer beter kan doen is het specificeren van een scenario.
+
+15dec
+3 Studievragen over navigeren en labels:
+1. Wat zijn straatnaamborden
+2. Wat is een bewegwijzering
+3. Wat is het nut van een navigatie-bar?
