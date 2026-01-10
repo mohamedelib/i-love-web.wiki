@@ -425,3 +425,8 @@ Wat goed ging tijdens de user test was dat uiteindelijk nadat ik het scenario ha
 1. Wat zijn straatnaamborden
 2. Wat is een bewegwijzering
 3. Wat is het nut van een navigatie-bar?
+
+9jan
+Mijn projectboard is bijgewerkt en helemaal up to date,
+Door de code/design review bij andere heb ik bij mijzelf opgemerkt dat ik code tevaak herhaal.
+responsive text sizes ga ik gebruiken voor mn project.
