@@ -430,3 +430,10 @@ Wat goed ging tijdens de user test was dat uiteindelijk nadat ik het scenario ha
 Mijn projectboard is bijgewerkt en helemaal up to date,
 Door de code/design review bij andere heb ik bij mijzelf opgemerkt dat ik code tevaak herhaal.
 responsive text sizes ga ik gebruiken voor mn project.
+
+13jan
+De DODs die ik al kan toevoegen zijn:
+"Er is een volledige debriefing geschreven voor de opdrachtgever en de feedback van de opdrachtgever op de debriefing is gedocumenteerd in een issue en verwerkt"
+"Je hebt gestructureerd en iteratief gewerkt met behulp van de mobile first aanpak en je werkwijze gedocumenteerd in issues"
+
+Ik heb nog geen advanced layouts gemaakt.
