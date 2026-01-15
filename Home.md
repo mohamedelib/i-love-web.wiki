@@ -431,9 +431,32 @@ Mijn projectboard is bijgewerkt en helemaal up to date,
 Door de code/design review bij andere heb ik bij mijzelf opgemerkt dat ik code tevaak herhaal.
 responsive text sizes ga ik gebruiken voor mn project.
 
-13jan
+12jan
 De DODs die ik al kan toevoegen zijn:
 "Er is een volledige debriefing geschreven voor de opdrachtgever en de feedback van de opdrachtgever op de debriefing is gedocumenteerd in een issue en verwerkt"
 "Je hebt gestructureerd en iteratief gewerkt met behulp van de mobile first aanpak en je werkwijze gedocumenteerd in issues"
 
 Ik heb nog geen advanced layouts gemaakt.
+
+14jan
+
+De 3 nieuwe css properties die ik heb geleerd zijn:
+`transition: cubic-bezier;`
+Hiermee kun je bepalen hoe snel een animatie zich afspeelt op bepaalde momenten in de animatie. Een voorbeeld kun je vinden in mijn codepen:
+https://codepen.io/moelib/pen/myEOvzG 
+
+`animation-delay`, zorgt ervoor dat er een delay wordt toegevoegd voordat de interactie afgespeeld wordt. Voorbeeld hiervan:
+https://dev.to/dailydevtips1/delay-your-css-animations-to-make-them-cleaner-2fae
+
+`filter` Hiermee kun je effecten animeren zoals blur of brightness.  Voorbeeld hiervan:
+https://egghead.io/lessons/css-use-the-filter-property-in-css-to-create-blur-effects-on-elements
+
+2 principes die ik nog niet echt begrijp
+Squash and Stretch
+Gebruik ik dit principe ook bij knoppen en andere stijve objecten(dingen die niet vervormen)?
+
+Ease in and ease out
+Wanneer gebruik ik linear en wanneer ease in and ease out?
+
+De principe die ik ga toevoegen is anticipation op mijn save button op mijn persoonlijke website.
+
