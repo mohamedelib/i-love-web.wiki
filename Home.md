@@ -502,11 +502,17 @@ nesting:
 https://github.com/mohamedelib/the-startup-responsive-interactive-website/blob/main/styles.css#L175-L194
  
 Ik weet verschillende regels voor leesbaarheid van tekst, hoe ik de typografie kan aanpassen met CSS, en welke properties en units ik wanneer in kan zetten.
+
+https://github.com/mohamedelib/the-startup-responsive-interactive-website/issues/3
  🤓 
 Ik weet hoe kleurcontrast te maken heeft met visuele hiërarchie én met toegankelijkheid, en hoe ik dit kan testen en verbeteren.
 🤓 
- 
+ https://github.com/mohamedelib/the-startup-responsive-interactive-website/issues/16
+
 Ik weet hoe ik een duidelijke Readme en Wiki kan opleveren, hoe ik Markdown hierin toe kan passen, hoe ik mijn werk aan een opdrachtgever presenteer tijdens een Sprint Review en hoe ik inhoudelijke feedback kan krijgen.
+
+https://github.com/mohamedelib/the-startup-responsive-interactive-website/blob/main/README.md
+https://github.com/mohamedelib/the-startup-responsive-interactive-website/issues/17
  
 🤓 
 Ik weet wat in CSS specificity, cascade en inheritance betekenen, en kan deze onderwerpen via een schets uitleggen aan iemand anders.
@@ -516,25 +522,34 @@ Ik weet verschillende Gestalt wetten te benoemen en kan ze inzetten om ontwerpen
  
 Ik weet hoe ik in HTML formulieren en formulierelementen maak, hoe ik validatieregels in HTML attributen meegeef, hoe ik verschillende states kan stylen met CSS en wat het verschil is tussen een placeholder en een label.
 🤓 
- 
+ https://github.com/mohamedelib/the-startup-responsive-interactive-website/blob/main/index.html#L65-L209
+
 Ik weet wat Custom Properties in CSS zijn, waarom ze zo heten, hoe je ze gebruikt en dynamisch inzet, en hoe ze samenwerken met specificity, cascade en inheritance.
 🤓 
- 
+ https://github.com/mohamedelib/the-startup-responsive-interactive-website/blob/main/stylesheet.css
+
 Ik weet de basis van programmeren, zoals variabelen, functies, loops en data types, en ik weet wat het verschil is tussen een imperatieve taal en een declaratieve taal.
-🤓 
+😓  
  
 Ik weet wat keyframe animaties in CSS zijn, hoe je ze kunt gebruiken, hoe ze verschillen van transitions, en wanneer je wat inzet.
 🤓 
- 
+ https://github.com/mohamedelib/the-startup-responsive-interactive-website/blob/main/styles.css#L211-L221
+
 Ik weet het verschil tussen feedback en feedforward in een User Interface, hoe die samenwerken, en hoe duidelijke labels de User Interface beter kunnen maken.
 🍗 
+
+https://github.com/mohamedelib/the-startup-responsive-interactive-website/blob/main/README.md#feed-forward
  
 Ik weet wat een gebruikerstest is, hoe je deze voorbereidt, en hoe je met een user story, testplan, scenario en observeren tot bruikbare testresultaten komt.
 🤓 
+
+https://github.com/mohamedelib/the-startup-responsive-interactive-website/issues/10#issuecomment-3759077733
  
 Ik weet hoe ik in JavaScript via het Document Object Model met querySelector, addEventListener en classList micro-interacties toe kan voegen aan mijn website.
- 
+ https://github.com/mohamedelib/the-startup-responsive-interactive-website/blob/main/scripts/script.js
 🍗 
 Ik weet wat UI events en event properties zijn, hoe ik verschillende UI events in JavaScript kan gebruiken, en wat een callback functie is.
+
+https://github.com/mohamedelib/the-startup-responsive-interactive-website/blob/main/scripts/script.js#L21C1-L22C47
 🤓 
 
