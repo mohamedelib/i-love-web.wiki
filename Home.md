@@ -498,6 +498,8 @@ https://github.com/mohamedelib/the-startup-responsive-interactive-website/issues
 mobile first
 
 nesting:
+
+https://github.com/mohamedelib/the-startup-responsive-interactive-website/blob/main/styles.css#L175-L194
  
 Ik weet verschillende regels voor leesbaarheid van tekst, hoe ik de typografie kan aanpassen met CSS, en welke properties en units ik wanneer in kan zetten.
  🤓 
