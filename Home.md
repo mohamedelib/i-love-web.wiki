@@ -475,16 +475,29 @@ https://github.com/mohamedelib/the-startup-responsive-interactive-website/issues
  🤓 
 Ik weet hoe ik Figma kan gebruiken om te variëren, hoe ik interactieve prototypes kan maken, en ik kan inschatten op welk moment ik verder ga in code.
 🤓 
+
+https://www.figma.com/design/zaVDmms1r07YTgDviSqiIc/Untitled?node-id=0-1&p=f&t=BUaTObll4dbHmyq5-0
  
 Ik weet alle Layout Modes in CSS en eigenschappen van elke te benoemen, kan van (onderdelen van) een ontwerp bepalen welke ik inzet, en ze toepassen en combineren.
  😅 
+
+https://github.com/fdnd-task/layout-in-css
+
 Ik weet wat de WCAG richtlijnen zijn, hoe ik een WCAG audit met automatische en handmatige tests doe, en hoe ik testresultaten kan verwerken.
  🍗 
 Ik weet hoe ik met alleen HTML een prototype van (een deel van) een ontwerp maak, en waarom een robuust fundament belangrijk is, voordat ik volgende lagen toevoeg.
 🤓 
- 
+
+https://github.com/mohamedelib/the-startup-responsive-interactive-website/issues/16
+
 Ik weet hoe ik Mobile First ontwerp en ontwikkel, hoe ik dat kan herkennen in mijn CSS, hoe CSS nesting hierbij kan helpen, en wat het voordeel is van deze manier.
 🤓 
+
+https://github.com/mohamedelib/the-startup-responsive-interactive-website/issues/4
+
+mobile first
+
+nesting:
  
 Ik weet verschillende regels voor leesbaarheid van tekst, hoe ik de typografie kan aanpassen met CSS, en welke properties en units ik wanneer in kan zetten.
  🤓 
