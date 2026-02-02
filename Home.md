@@ -553,3 +553,36 @@ Ik weet wat UI events en event properties zijn, hoe ik verschillende UI events i
 https://github.com/mohamedelib/the-startup-responsive-interactive-website/blob/main/scripts/script.js#L21C1-L22C47
 🤓 
 
+2 februari
+
+Mini quiz:
+
+Hoe link je bestanden vanuit je public map?
+Door een / voor de link te zetten dus bijvoorbeeld /styles/style.css “/“ staat voor Public
+
+Wanneer moet je je server herstarten?
+na code wijzigingen
+
+Wat moet je doen om je server te herstarten?
+^+c op mac
+
+Heb je syntax highlighting voor liquid code aan staan?
+Ja door de Shopify liquid plugin die ik heb gedeeld in teams!
+
+Hoe open je de terminal met je keyboard?
+cmd+~
+
+Wat staat er in de node modules map?
+
+Hierin staan alle code die mijn project nodig heeft om node js te draaien, alleen die ik zelf niet heb geschreven.
+
+Welke liquid filters heb je al gebruikt?
+nog geen
+
+Neem bronnen uit de workshop over in je | Love Web
+https://www.youtube.com/watch?v=OmQhOnBzg_k
+https://nodejs.org/en/learn/getting-started/introduction-to-nodejs
+https://liquidjs.com/tutorials/intro-to-liquid.html
+https://render.com/
+https://liquidjs.com/tutorials/intro-to-liquid.html
+https://liquidjs.com/filters/overview.html
