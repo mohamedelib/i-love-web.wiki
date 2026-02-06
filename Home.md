@@ -586,3 +586,23 @@ https://liquidjs.com/tutorials/intro-to-liquid.html
 https://render.com/
 https://liquidjs.com/tutorials/intro-to-liquid.html
 https://liquidjs.com/filters/overview.html
+
+Woensdag 5 feb
+
+1. Liquid is een manier om HTML te vullen met data. 
+
+2. Liquid filters passen data aan. Bijvoorbeeld tekst korter maken of een getal afronden.
+
+3. Nee. Liquid zie je niet in de browser. Alleen de HTML komt daar aan.
+
+4. Liquid draait op de server. Dat gebeurt voordat de pagina wordt verstuurd.
+
+5. HTML draait in de browser. De browser laat de pagina zien.
+
+6. Een route is een URL. Die URL zegt wat de server moet laten zien.
+
+7. Een route wijst naar een bestand. Dat bestand bevat de HTML of Liquid.
+
+8. Nee. De browser laat geen bestandsnamen zien. 
+
+9. JSON.parse zet tekst om naar data die JavaScript snapt. Dan kun je ermee werken.
