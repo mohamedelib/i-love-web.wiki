@@ -607,6 +607,14 @@ Woensdag 5 feb
 
 9. JSON.parse zet tekst om naar data die JavaScript snapt. Dan kun je ermee werken.
 
+
+
+9februari
+
+Belangrijke bronnen vandaag:
+https://github.com/fdnd-task/your-tribe-squad-page/blob/main/docs/team-canvas.md
+https://directus.io/docs/guides/connect/query-parameters#sort
+
 11februari
 
 Parameters zijn paramaters die je toevoegd aan je url om bijvoorbeeld iets te sorteren of filteren.
