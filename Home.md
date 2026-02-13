@@ -606,3 +606,13 @@ Woensdag 5 feb
 8. Nee. De browser laat geen bestandsnamen zien. 
 
 9. JSON.parse zet tekst om naar data die JavaScript snapt. Dan kun je ermee werken.
+
+11februari
+
+Parameters zijn paramaters die je toevoegd aan je url om bijvoorbeeld iets te sorteren of filteren.
+Op for loops kun je de html gebruiken die je wilt hebben voor elk persoon. Dus je kan in 1x een profile card maken voor elk persoon.
+De liquid tags die ik al ken zijn if statements en for loops en render.
+De filters die ik al heb gebruikt zijn filter op squads.
+Wat ik versta onder url design is hoe je een url van een website logisch opbouwt zodat het duidelijk en bruikbaar is.
+
+Lelijke urls vind ik urls met veel tekens en cijfers.
