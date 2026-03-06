@@ -624,3 +624,89 @@ De filters die ik al heb gebruikt zijn filter op squads.
 Wat ik versta onder url design is hoe je een url van een website logisch opbouwt zodat het duidelijk en bruikbaar is.
 
 Lelijke urls vind ik urls met veel tekens en cijfers.
+
+Maandag 2 maart
+Debriefing gaat dezelfde dag verstuurd worden.
+De taken van de sprintplanning staan in de projectboard, alleen geen uren inschatting.
+
+Woensdag 4 maart
+JSON
+JSON is een formaat om data op te slaan en uit te wisselen tussen systemen. Het gebruikt tekst die lijkt op JavaScript objecten.
+
+object
+Een object is een verzameling van data. Het bevat meerdere key value paren tussen { }.
+
+Voorbeeld
+{ "name": "Mohamed", "age": 20 }
+
+array
+Een array is een lijst met meerdere waarden. De waarden staan tussen [ ].
+
+
+### Abstracte begrippen
+nested
+Data die in andere data zit. Bijvoorbeeld een object of array binnen een object.
+
+schema
+Een schema beschrijft hoe de data moet zijn opgebouwd. Het bepaalt welke velden bestaan en welk type data ze hebben.
+
+parse
+Parse betekent dat een programma tekst omzet naar bruikbare data. Bijvoorbeeld JSON tekst omzetten naar een JavaScript object.
+
+serialize
+Serialize betekent data omzetten naar een formaat dat verstuurd of opgeslagen kan worden. Bijvoorbeeld een object omzetten naar JSON tekst.
+
+encode
+Encode betekent data omzetten naar een andere representatie zodat systemen het kunnen versturen of opslaan.
+
+decode
+Decode betekent de gecodeerde data weer terugzetten naar de originele vorm.
+
+payload
+De payload is de data die wordt meegestuurd in een request of response. Dit is de inhoud van het bericht.
+
+API
+Een API is een systeem waarmee twee programma’s met elkaar communiceren en data uitwisselen.
+
+request
+Een request is een verzoek dat een client naar een server stuurt om data op te vragen of iets te doen.
+
+response
+Een response is het antwoord van de server op een request. Hierin staat meestal de gevraagde data.
+
+Voorbeeld
+[ "apple", "banana", "orange" ]
+
+key
+De key is de naam van een stukje data. Het beschrijft wat de waarde betekent.
+
+Voorbeeld
+"name"
+
+value
+De value is de daadwerkelijke data die bij een key hoort.
+
+Voorbeeld
+"Mohamed"
+
+string
+Een string is tekst. In JSON staat tekst altijd tussen aanhalingstekens.
+
+Voorbeeld
+"Amsterdam"
+
+number
+Een number is een getal.
+
+Voorbeeld
+25
+
+boolean
+Een boolean kan alleen twee waarden hebben.
+true of false
+
+null
+Null betekent dat er geen waarde is opgeslagen.
+
+Voorbeeld
+"age": null
