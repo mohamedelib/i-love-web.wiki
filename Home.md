@@ -710,3 +710,24 @@ Null betekent dat er geen waarde is opgeslagen.
 
 Voorbeeld
 "age": null
+
+11 maart
+Welke notatie gebruik jij in je project om data op te halen uit Directus? JSON notatie, Array notatie?
+In mijn project gebruik ik de JSON notatie. Je haalt data op met fetch en leest het als JSON:
+
+Hoeveel experimenten met de query parameter in Directus heb je kunnen maken?
+Ik heb de filter parameter gebruikt.
+
+Hoeveel van de 51 Liquid filters heb je al uitgeprobeerd?
+
+3-4 tags en 1 filter
+
+16maart 
+Low-fi idee schets van de POST interactie
+~30 min Wireframe getekend met empty state, ideal state en error state van het comment formulier.
+
+Wireflow met breakdown van de interactie
+Uur aan gezeten
+
+Bouwen van de functionaliteit in HTML en Server-Side Rendering
+Dit duurde wel echt een tijd, weet niet echt hoe lang het heeft geduurt. 
