@@ -730,4 +730,11 @@ Wireflow met breakdown van de interactie
 Uur aan gezeten
 
 Bouwen van de functionaliteit in HTML en Server-Side Rendering
-Dit duurde wel echt een tijd, weet niet echt hoe lang het heeft geduurt. 
+Dit duurde wel echt een tijd, weet niet echt hoe lang het heeft geduurt.
+
+23 maart
+er zijn 3 strategien De Cascade, Feature detection in CSS: @supports ​, Media Queries in CSS: @media ​ Feature detection in JS.
+Ik heb de @supports gebruikt.
+
+De component die ik ga bespreken is de FAQ. En voor de week erop switchcontrol
+ 
