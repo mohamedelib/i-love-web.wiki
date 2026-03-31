@@ -738,3 +738,5 @@ Ik heb de @supports gebruikt.
 
 De component die ik ga bespreken is de FAQ. En voor de week erop switchcontrol
  
+30maart
+De ui component die ik ga bespreken is de switch control
